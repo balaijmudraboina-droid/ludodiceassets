@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "diceList": [
+    {
+      "id": "bonsai_zen_garden",
+      "name": "Bonsai Zen Garden",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Bonsai%20Zen%20Garden.png",
+      "price": 300,
+      "currency": "diamonds"
+    },
+    {
+      "id": "candy_pop_jelly",
+      "name": "Candy Pop Jelly",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Candy%20Pop%20Jelly.png",
+      "price": 1,
+      "currency": "ad"
+    },
+    {
+      "id": "pharaoh_scarab_lapis",
+      "name": "Pharaoh Scarab & Lapis",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Pharaoh%20Scarab%20%26%20Lapis%20Lazuli.png",
+      "price": 600,
+      "currency": "diamonds"
+    },
+    {
+      "id": "pirate_treasure_chest",
+      "name": "Pirate Treasure Chest",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Pirate%20Treasure%20Chest.png",
+      "price": 450,
+      "currency": "diamonds"
+    },
+    {
+      "id": "royal_chess_marble",
+      "name": "Royal Chess Marble",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Royal%20Chess%20Knight%20Marble.png",
+      "price": 500,
+      "currency": "diamonds"
+    },
+    {
+      "id": "royal_gold_ivory",
+      "name": "Royal Gold & Ivory",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Royal%20Gold%20%26%20Ivory.png",
+      "price": 750,
+      "currency": "diamonds"
+    },
+    {
+      "id": "sakura_porcelain",
+      "name": "Sakura Porcelain Kintsugi",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Sakura%20Porcelain%20Kintsugi.png",
+      "price": 550,
+      "currency": "diamonds"
+    },
+    {
+      "id": "terracotta_peacock",
+      "name": "Terracotta & Peacock",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Terracotta%20%26%20Peacock%20Feather.png",
+      "price": 400,
+      "currency": "diamonds"
+    },
+    {
+      "id": "wooden_carved_totem",
+      "name": "Wooden Carved Totem",
+      "spriteUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/ludodiceassets/main/Wooden%20Carved%20Totem.png",
+      "price": 1,
+      "currency": "ad"
+    }
+  ]
+}
